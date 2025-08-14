@@ -3,13 +3,13 @@ An interactive Power BI dashboard built using sample Amazon product sales data t
 
 Developed an interactive Power BI dashboard using sample Amazon sales data. The dashboard provides insights into:
 
-YTD & QTD Sales, Products Sold, and Reviews
+1) YTD & QTD Sales, Products Sold, and Reviews
 
-Sales trends by Month & Week
+2) Sales trends by Month & Week
 
-Top-selling products & categories
+3) Top-selling products & categories
 
-Review-based product ranking
+4) Review-based product ranking
 
 This project showcases data cleaning, visualization, and storytelling through dynamic filters, enabling better sales performance tracking.
 
