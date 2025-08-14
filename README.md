@@ -19,3 +19,7 @@ This project showcases data cleaning, visualization, and storytelling through dy
 
 https://github.com/user-attachments/assets/7715c39d-9a15-42db-a57c-824d6a6eef06
 
+
+
+📚 Currently Learning & Exploring:
+#DataAnalysis #PowerBI #DataVisualization #BusinessIntelligence #DataCleaning #DashboardDesign #DataStorytelling #DAX #Excel #DataDriven
